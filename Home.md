@@ -11,7 +11,9 @@ Here is the link to the [Business Rules Maintenance Tool documentation](https://
 #### Pentaho Data Integration
 For Pentaho Data Integration - the Pentaho ETL tool - two plugins are available to use the rule engine inside the ETL process. One plugin executes the business logic (rules) inside the ETL transformation. The other plugin sends the data to a server running the rule engine and executes the business logic on the server.
 
+Here is the link to the plugin documentation: [Jare Plugin](https://github.com/uwegeercken/jareplugin/wiki)
+
 #### Other usage
 Besides the Pentaho plugins, the rule engine can be used in any Java related software; e.g in Kafka comsumers or producers, in Hadoop map reduce or e.g. a java based web application.
 
-#### Documentation
+Read my blog with details and example to the rule engine: [Datamelt Blog](https://datamelt.weebly.com/)
