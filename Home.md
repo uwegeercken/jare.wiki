@@ -16,4 +16,6 @@ Here is the link to the plugin documentation: [Jare Plugin](https://github.com/u
 #### Other usage
 Besides the Pentaho plugins, the rule engine can be used in any Java related software; e.g in Kafka comsumers or producers, in Hadoop map reduce or e.g. a java based web application.
 
+See the KafkaRuleEngine github repository at: [KafkaRuleEngine](https://github.com/uwegeercken/kafka-ruleengine)
+
 Read my blog with details and examples to the rule engine, Kafka, Haddop, Nifi and others: [Datamelt Blog](https://datamelt.weebly.com/)
