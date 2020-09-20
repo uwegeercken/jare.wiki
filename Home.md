@@ -16,7 +16,7 @@ For Pentaho Data Integration - the Pentaho ETL tool - two plugins are available 
 Here is the link to the plugin documentation: [Jare Plugin](https://github.com/uwegeercken/jareplugin/wiki)
 
 #### Tweakstreet Data Integration
-Recently the [Tweakstreet Data Integration tool](https://tweakstreet.io/) rised which has a new was of doing data integration with nested data structures and using "function as a value". A plugin was developed to use the Tweakstreet tool with the rule engine and will be released soon,
+Recently the [Tweakstreet Data Integration tool](https://tweakstreet.io/) rised which has a new was of doing data integration with nested data structures and using "function as a value". A [plugin was developed](https://github.com/uwegeercken/jare-plugin-tweakstreet) to use the Tweakstreet tool with the rule engine and will be released soon,
 
 #### Other usage
 Besides the Pentaho plugins, the rule engine can be used in any Java related software; e.g in Kafka comsumers or producers, in Hadoop map reduce or e.g. a java based web application.
